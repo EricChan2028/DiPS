@@ -193,13 +193,15 @@ cd ..
 
 # post hoc reader factorial and no-memory reference (about 25 minutes with 22 workers)
 python addendum/scripts/launch_scope_factorial.py supplement out/runs_scope_factorial 22
-python addendum/scripts/launch_nomem.py           supplement out/runs_nomem 22
-python addendum/scripts/analyze_factorial.py      supplement out/runs_scope_factorial out/factorial_full.json
-python addendum/scripts/make_tables_cr.py         out/factorial_full.per_seed.csv out/tables
+python addendum/scripts/launch_nomem.py supplement out/runs_nomem 22
+python addendum/scripts/analyze_factorial.py supplement out/runs_scope_factorial \
+    out/factorial_full.json
+python addendum/scripts/make_tables_cr.py out/factorial_full.per_seed.csv out/tables
 
 # camera-ready threshold sweep (about 31 minutes with 20 workers)
-python addendum/scripts/launch_tau_sweep.py       supplement out/runs_tau_sweep 20
-python addendum/scripts/analyze_tau_sweep.py      out/runs_tau_sweep out/factorial_full.per_seed.csv out/tables
+python addendum/scripts/launch_tau_sweep.py supplement out/runs_tau_sweep 20
+python addendum/scripts/analyze_tau_sweep.py out/runs_tau_sweep \
+    out/factorial_full.per_seed.csv out/tables
 ```
 
 The readers added after the lock are installed by wrappers at import time, so the frozen source is
