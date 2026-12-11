@@ -1,0 +1,22 @@
+[
+  {
+    "method":"fcsg_ctx_nomem_safe",
+    "round":9,
+    "success_rate":0.775,
+    "avg_reward":0.7145,
+    "avg_token_cost":520.0,
+    "failure_recurrence_rate":0.0666666667,
+    "missing_prereq_rate":0.1583333333,
+    "missing_required_rate":0.1583333333,
+    "missing_prerequisite_rate":0.0,
+    "conflict_rate":0.025,
+    "substitute_rate":0.0416666667,
+    "executor_mismatch_rate":0.0,
+    "learned_negative_edges":0,
+    "pending_negative_pairs":0,
+    "learned_context_relations":6,
+    "pending_context_relations":14,
+    "learned_executor_edges":128,
+    "third_skill_attenuations":14
+  }
+]

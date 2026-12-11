@@ -1,0 +1,147 @@
+{
+  "manifest_version": "phase7-negative-confirmation-decision-v1",
+  "created": "2026-07-26",
+  "authority": "configs/phase7_negative_confirmation_v1.json",
+  "decision": "confirm_negative_relation_scope_study",
+  "primary_confirmed": true,
+  "mechanism_tradeoff_confirmed": false,
+  "density_interaction_confirmed": true,
+  "execution": {
+    "final_seeds": 21,
+    "relational_task_shares": [
+      0.2,
+      0.44,
+      0.6
+    ],
+    "share_seed_items_expected": 63,
+    "share_seed_items_passed": 63,
+    "analysis_round": 9,
+    "bootstrap_samples": 50000
+  },
+  "audit": {
+    "source_hashes_passed": true,
+    "artifact_audit_passed": true,
+    "context_graphs_reconstructed": 189,
+    "relational_events_replayed": 8649,
+    "fragmentation_reconstruction_passed": true,
+    "errors": []
+  },
+  "primary_non_superiority": {
+    "reference": "fcsg",
+    "reference_equal_share_completion": 0.75,
+    "practical_benefit_margin": 0.01,
+    "multiplicity": "Holm correction across H3, H4, and H5",
+    "candidates": [
+      {
+        "method": "fcsg_ctx_t1_s50",
+        "equal_share_completion": 0.7387566137566137,
+        "difference_vs_reference": -0.011243386243386241,
+        "paired_t_95": [
+          -0.019245097879723536,
+          -0.0032416746070489458
+        ],
+        "paired_bootstrap_95": [
+          -0.018518518518518507,
+          -0.0038359788359788433
+        ],
+        "paired_dz": -0.6396041610365303,
+        "holm_p_non_superiority": 1.011090685856312e-05,
+        "rules_out_one_point_benefit": true
+      },
+      {
+        "method": "fcsg_ctx_t2_s50",
+        "equal_share_completion": 0.7201058201058201,
+        "difference_vs_reference": -0.0298941798941799,
+        "paired_t_95": [
+          -0.04102478335015998,
+          -0.01876357643819982
+        ],
+        "paired_bootstrap_95": [
+          -0.040343915343915314,
+          -0.019973544973544987
+        ],
+        "paired_dz": -1.2225453540147493,
+        "holm_p_non_superiority": 4.735370017886156e-07,
+        "rules_out_one_point_benefit": true
+      },
+      {
+        "method": "fcsg_ctx_t2_s75",
+        "equal_share_completion": 0.7199735449735452,
+        "difference_vs_reference": -0.03002645502645503,
+        "paired_t_95": [
+          -0.04116936353853321,
+          -0.018883546514376848
+        ],
+        "paired_bootstrap_95": [
+          -0.04060846560846561,
+          -0.019973544973545015
+        ],
+        "paired_dz": -1.2265988225608664,
+        "holm_p_non_superiority": 4.735370017886156e-07,
+        "rules_out_one_point_benefit": true
+      }
+    ]
+  },
+  "registered_mechanism_tradeoff_at_share_0p44": {
+    "candidate": "fcsg_ctx_t2_s50",
+    "reference": "fcsg",
+    "missing_difference": -0.006349206349206341,
+    "missing_two_sided_t_95": [
+      -0.029698880924753143,
+      0.01700046822634046
+    ],
+    "missing_p_against_minus_0p01": 0.6261493304727436,
+    "missing_gate_confirmed": false,
+    "relation_difference": 0.03928571428571429,
+    "relation_two_sided_t_95": [
+      0.027462889949836772,
+      0.051108538621591815
+    ],
+    "relation_p_against_plus_0p005": 3.2515322949201062e-06,
+    "relation_gate_confirmed": true,
+    "conjunction_confirmed": false
+  },
+  "registered_density_interaction": {
+    "estimand": "(H0-H3 at share .60) - (H0-H3 at share .20)",
+    "mean": 0.020238095238095218,
+    "two_sided_t_95": [
+      0.0036353016192277182,
+      0.03684088885696272
+    ],
+    "one_sided_p": 0.009689078755882296,
+    "confirmed": true
+  },
+  "descriptive_scope_only_contrast": {
+    "status": "descriptive, not part of the registered confirmatory family",
+    "focal": "fcsg_ctx_t2_s50",
+    "comparator": "fcsg_v2_t2",
+    "equal_share_completion_difference": -0.008862433862433862,
+    "equal_share_two_sided_t_95": [
+      -0.014868,
+      -0.002856
+    ],
+    "share_0p20_difference": -0.003174603174603174,
+    "share_0p44_difference": -0.012301587301587305,
+    "share_0p60_difference": -0.011111111111111098,
+    "share_0p44_missing_difference": -0.0003968253968253968,
+    "share_0p44_relation_difference": 0.0126984126984127,
+    "share_0p44_relation_two_sided_t_95": [
+      0.00147,
+      0.023927
+    ]
+  },
+  "interpretation_boundary": [
+    "The confirmatory result rules out a one-percentage-point completion benefit for these three frozen context-indexing implementations in this benchmark.",
+    "The registered missing-versus-relational-failure conjunction failed and must not be reported as confirmed.",
+    "H4 versus H2 is the cleanest scope-only comparison, but its inferential summary is descriptive because it was not in the registered claim family.",
+    "No result establishes that all contextual negative memories fail, or that the findings transfer beyond the synthetic oracle-diagnosis setting."
+  ],
+  "authoritative_artifacts": [
+    "runs/phase7_final_confirmation/final_audit.json",
+    "runs/phase7_final_confirmation/context_fragmentation_audit.json",
+    "runs/phase7_final_confirmation/final_confirmation.json",
+    "runs/phase7_final_confirmation/primary_non_superiority.csv",
+    "runs/phase7_final_confirmation/context_fragmentation_summary.csv",
+    "docs/PHASE_7C_FINAL_CONFIRMATION_RESULTS.md"
+  ]
+}

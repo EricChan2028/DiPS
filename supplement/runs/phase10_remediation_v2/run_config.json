@@ -1,0 +1,75 @@
+{
+  "outdir": "runs/phase10_remediation_v2",
+  "seeds": [
+    1009,
+    1013,
+    1019,
+    1021,
+    1031,
+    1033,
+    1039,
+    1049,
+    1051,
+    1061,
+    1063,
+    1069,
+    1087,
+    1091,
+    1093,
+    1097,
+    1103,
+    1109,
+    1117,
+    1123,
+    1129
+  ],
+  "methods": [
+    "fcsg_ctx_global_t2_safe",
+    "fcsg_ctx_max_t2_s50_safe",
+    "fcsg_ctx_top3_t2_s50_safe",
+    "fcsg_ctx_top3_t2_s50_bypass",
+    "fcsg_ctx_bayes_t2_s50_safe",
+    "fcsg_ctx_bayes_hybrid_t2_s50_safe",
+    "fcsg"
+  ],
+  "rounds": 10,
+  "tasks_per_round": 80,
+  "eval_tasks_per_round": 120,
+  "tasks_per_split": 240,
+  "library_size": 300,
+  "conflict_rate": 0.3,
+  "substitute_rate": 0.35,
+  "budget": 5,
+  "parallel": 10,
+  "resume": true,
+  "python": "python",
+  "conditions": [
+    {
+      "share": 0.2,
+      "attribution_noise": 0.0
+    },
+    {
+      "share": 0.44,
+      "attribution_noise": 0.0
+    },
+    {
+      "share": 0.6,
+      "attribution_noise": 0.0
+    },
+    {
+      "share": 0.44,
+      "attribution_noise": 0.1
+    },
+    {
+      "share": 0.44,
+      "attribution_noise": 0.2
+    }
+  ],
+  "generic_relational_hazards": "exclude",
+  "eval_task_policy": "shared",
+  "method_rng_policy": "isolated",
+  "diagnoser": "oracle",
+  "diagnosis_noise_mode": "attribution_crn",
+  "python_hash_seed": "0",
+  "launched_at": "2026-07-27 03:06:56"
+}

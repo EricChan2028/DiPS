@@ -1,0 +1,12 @@
+{
+  "manifest_version": "phase10-remediation-decision-v1",
+  "primary_adaptive_rescue_confirmed": false,
+  "primary_components": {
+    "top3_superior_to_max": true,
+    "top3_noninferior_to_global_minus_1pp": false
+  },
+  "mechanism_conjunction_confirmed": false,
+  "noise_20_advantage_positive": true,
+  "noise_20_degradation_noninferior_minus_1pp": true,
+  "reporting_rule": "Report every registered comparison and retain the locked Phase-7 negative result regardless of this decision."
+}

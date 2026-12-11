@@ -1,0 +1,26 @@
+{
+  "candidate": "fcsg_ctx_t2_s50",
+  "share": 0.44,
+  "missing_difference": -0.006349206349206341,
+  "missing_paired_sd": 0.051296033655469586,
+  "missing_two_sided_95": [
+    -0.029698880924753143,
+    0.01700046822634046
+  ],
+  "missing_one_sided_95_upper": 0.0129567933601819,
+  "missing_margin": -0.01,
+  "missing_p_one_sided": 0.6261493304727436,
+  "missing_gate_confirmed": false,
+  "relation_difference": 0.03928571428571429,
+  "relation_paired_sd": 0.025973124082465975,
+  "relation_two_sided_95": [
+    0.027462889949836772,
+    0.051108538621591815
+  ],
+  "relation_one_sided_95_lower": 0.02951035564188812,
+  "relation_margin": 0.005,
+  "relation_p_one_sided": 3.2515322949201062e-06,
+  "relation_gate_confirmed": true,
+  "tradeoff_confirmed": false,
+  "multiplicity_note": "The directional tradeoff is a conjunction; both component tests must reject at alpha .05 (intersection-union test)."
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "phase10-pooling-exploration-replay-v1",
+  "evaluator_only": true,
+  "items_reconstructed": 630,
+  "relational_events": 29166,
+  "reconstruction_passed": true,
+  "errors": [],
+  "causal_boundary": "Weights and active-before flags are memory-state coverage. Only the prospectively matched safe-vs-bypass policy contrast supports a trajectory-level exploration comparison."
+}

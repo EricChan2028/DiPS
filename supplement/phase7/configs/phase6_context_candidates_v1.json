@@ -1,0 +1,133 @@
+{
+  "manifest_version": "phase6-context-v1",
+  "created": "2026-07-26",
+  "status": "locked_before_implementation_and_execution",
+  "relation_memory_hypothesis": "Pairwise skill incompatibility can be conditional on observable task context; context-agnostic negative edges incur avoidable relational-failure or required-skill-omission error when the same pair changes compatibility across contexts.",
+  "development_seeds": [
+    211,
+    223,
+    227,
+    229,
+    233,
+    239,
+    241
+  ],
+  "forbidden_final_seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ],
+  "observable_context": {
+    "inputs": [
+      "task.domain",
+      "task.query"
+    ],
+    "normalization": "Lowercase alphanumeric/underscore tokens; remove the fixed boilerplate set; add the domain and an explicit-vs-implicit operation-token marker; store the sorted unique token set.",
+    "forbidden_inputs": [
+      "task_id",
+      "required_skills",
+      "forbidden_pairs",
+      "expected_executor",
+      "canonical_predicate_ids",
+      "heldout_outcomes"
+    ]
+  },
+  "contextual_relation_rule": {
+    "direction": "diagnosed culprit source -> protected target",
+    "evidence": "Each conflict/substitute diagnosis adds its third-skill-adjusted evidence to the exact observable context signature.",
+    "activation": "For a current task, a stored signature is eligible only when token-set Jaccard similarity meets the candidate threshold. The maximum similarity-weighted evidence over eligible signatures must reach the evidence threshold.",
+    "positive_guard": "Declared or learned requires edges block a contextual negative update; empirical follows edges do not, because they are themselves task-context observations.",
+    "retrieval": "Only activated direct relations inside the current composition are blocked. A newly considered protected target may replace roots whose closure contains a culprit.",
+    "global_penalties_removed": [
+      "global negative graph edge",
+      "two-hop negative neighbors",
+      "generic skill failure risk",
+      "generic pair cofailure risk",
+      "global known-bad utility penalty"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "H0",
+      "method": "fcsg",
+      "role": "closure-safe global legacy reference"
+    },
+    {
+      "id": "H1",
+      "method": "skillsdag_plus",
+      "role": "simple prerequisite-graph plus global negative-edge control"
+    },
+    {
+      "id": "H2",
+      "method": "fcsg_v2_t2",
+      "role": "source-directed but context-agnostic control"
+    },
+    {
+      "id": "H3",
+      "method": "fcsg_ctx_t1_s50",
+      "evidence_threshold": 1,
+      "context_similarity_threshold": 0.5
+    },
+    {
+      "id": "H4",
+      "method": "fcsg_ctx_t2_s50",
+      "evidence_threshold": 2,
+      "context_similarity_threshold": 0.5
+    },
+    {
+      "id": "H5",
+      "method": "fcsg_ctx_t2_s75",
+      "evidence_threshold": 2,
+      "context_similarity_threshold": 0.75
+    }
+  ],
+  "primary_protocol": {
+    "relational_task_shares": [
+      0.2,
+      0.44,
+      0.6
+    ],
+    "generic_relational_hazards": "exclude",
+    "rounds": 10,
+    "tasks_per_round": 80,
+    "tasks_per_split": 240,
+    "eval_tasks_per_round": 120,
+    "library_size": 300,
+    "budget": 5,
+    "eval_task_policy": "shared",
+    "method_rng_policy": "isolated",
+    "primary_score": "Mean final heldout completion averaged equally over shares 0.20, 0.44, and 0.60."
+  },
+  "eligibility_constraints": [
+    "Exact online and heldout trajectories across H3-H5 at share zero, where no contextual negative diagnosis occurs.",
+    "At share 0.44, conflict plus substitute failure rate no more than 0.5 percentage points above H0.",
+    "At share 0.44, combined missing-skill rate at least 1.0 percentage point below H0.",
+    "Mean completion across the three primary shares strictly exceeds both H0 and H1.",
+    "No privileged task field or heldout outcome is read."
+  ],
+  "tie_breakers": [
+    "Higher worst-share completion over 0.20, 0.44, and 0.60.",
+    "Smaller completion degradation at diagnosis noise 0.20.",
+    "Fewer active context-relation signatures.",
+    "Higher evidence threshold and higher similarity threshold when completion differs by less than 0.5 percentage points."
+  ],
+  "stop_rule": "Run the registered primary sweep once. If at least one context candidate is eligible, run one six-share and one four-level noise pass for eligible candidates plus H0-H2, then freeze once. If none is eligible, stop mechanism optimization and redesign the paper as a negative result."
+}

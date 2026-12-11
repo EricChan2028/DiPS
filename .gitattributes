@@ -1,0 +1,3 @@
+# Keep every file byte for byte as recorded, so that
+# supplement/MANIFEST.sha256 verifies on every platform.
+* -text

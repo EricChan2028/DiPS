@@ -1,0 +1,215 @@
+{
+  "manifest_version": "phase10-review-remediation-v1",
+  "created": "2026-07-26",
+  "status": "locked_before_execution",
+  "origin": {
+    "review_score": "5.8/10 mock review",
+    "quality_target": "8/10-quality revision; no external score guarantee",
+    "locked_prior_result": "Phase 7 remains a prospective negative result for H3-H5 and is not recomputed or reinterpreted.",
+    "design_basis": "Frozen Phase-7 replay showed evidence fragmentation and that every active-before relational failure was scheduled-bypass-exposed. A retrospective coverage audit found top-3 similarity-weighted pooling captured all eligible signatures on observed H4 failures while remaining bounded.",
+    "fresh_seed_check": "No seed_1009 through seed_1129 directory for the registered seed set existed anywhere under runs/ at lock time."
+  },
+  "paper_question": "Can a matched, bounded evidence-pooling policy recover the fragmentation deficit of contextual negative-relation memory without losing more than one completion percentage point to an otherwise identical global pooling policy, and are its conclusions robust to relation-bypass exploration and culprit-attribution error?",
+  "execution": {
+    "outdir": "runs/phase10_remediation",
+    "seeds": [
+      1009,
+      1013,
+      1019,
+      1021,
+      1031,
+      1033,
+      1039,
+      1049,
+      1051,
+      1061,
+      1063,
+      1069,
+      1087,
+      1091,
+      1093,
+      1097,
+      1103,
+      1109,
+      1117,
+      1123,
+      1129
+    ],
+    "conditions": [
+      {
+        "share": 0.2,
+        "attribution_noise": 0.0
+      },
+      {
+        "share": 0.44,
+        "attribution_noise": 0.0
+      },
+      {
+        "share": 0.6,
+        "attribution_noise": 0.0
+      },
+      {
+        "share": 0.44,
+        "attribution_noise": 0.1
+      },
+      {
+        "share": 0.44,
+        "attribution_noise": 0.2
+      }
+    ],
+    "methods": [
+      "fcsg_ctx_global_t2_safe",
+      "fcsg_ctx_max_t2_s50_safe",
+      "fcsg_ctx_top3_t2_s50_safe",
+      "fcsg_ctx_top3_t2_s50_bypass",
+      "fcsg_ctx_bayes_t2_s50_safe",
+      "fcsg_ctx_bayes_hybrid_t2_s50_safe",
+      "fcsg"
+    ],
+    "policy_labels": {
+      "H6": "fcsg_ctx_global_t2_safe",
+      "H7": "fcsg_ctx_max_t2_s50_safe",
+      "H8": "fcsg_ctx_top3_t2_s50_safe",
+      "H9": "fcsg_ctx_top3_t2_s50_bypass",
+      "H10": "fcsg_ctx_bayes_t2_s50_safe",
+      "H11": "fcsg_ctx_bayes_hybrid_t2_s50_safe",
+      "H0_reference": "fcsg"
+    },
+    "work_items": 105,
+    "rounds": 10,
+    "tasks_per_round": 80,
+    "eval_tasks_per_round": 120,
+    "tasks_per_split": 240,
+    "library_size": 300,
+    "budget": 5,
+    "conflict_rate": 0.3,
+    "substitute_rate": 0.35,
+    "predicate_noise": 0.3,
+    "generic_relational_hazards": "exclude",
+    "diagnoser": "oracle",
+    "diagnosis_noise_mode": "attribution_crn",
+    "eval_task_policy": "shared",
+    "method_rng_policy": "isolated",
+    "exploration_rate": 0.15,
+    "effective_exploration_schedule": "deterministic every sixth retrieval call (16.7%) because int(1/0.15)=6",
+    "python_hash_seed": "0",
+    "analysis_round": 9
+  },
+  "matched_policy_family": {
+    "shared_settings": {
+      "negative_writer": "context-keyed fractional third-skill-attenuated culprit-to-protected evidence",
+      "evidence_threshold": 2,
+      "context_similarity_threshold": 0.5,
+      "protected_target_replacement": true,
+      "source_target_attribution": true,
+      "closure_safe_composition": true,
+      "type_gate": true,
+      "score_exploration_schedule": "every sixth call"
+    },
+    "H6_global_safe": "Sum all context-keyed negative evidence for a pair at read time; ignore context only at read time; never bypass an active relation.",
+    "H7_max_safe": "Use the maximum similarity-weighted eligible context bucket; never bypass an active relation.",
+    "H8_top3_safe": "Sum at most the three most similar eligible context buckets after similarity weighting; never bypass an active relation.",
+    "H9_top3_bypass": "Identical to H8, but scheduled exploration may bypass active relations as in H3-H5.",
+    "H10_bayes_safe": "Top-3 local negative and successful co-composition counterevidence plus a weak pair-level global empirical-Bayes prior; false-block:false-allow costs 2:1; require local negative evidence at least 2; never bypass an active relation.",
+    "H11_bayes_hybrid_safe": "Identical to H10 except the public context includes filtered unigrams plus adjacent filtered-token bigrams.",
+    "H0_reference": "Unchanged legacy composite system reference; excluded from the matched scope-only causal claim."
+  },
+  "primary_claim": {
+    "estimand": "For each seed, average final-round held-out completion equally over clean shares 0.20, 0.44, and 0.60.",
+    "adaptive_rescue_superiority": {
+      "contrast": "H8 top3-safe minus H7 max-safe",
+      "test": "one-sided paired t test against zero at alpha 0.05",
+      "practical_gate": "observed mean improvement must also be at least +0.005"
+    },
+    "global_noninferiority": {
+      "contrast": "H8 top3-safe minus H6 global-safe",
+      "margin": -0.01,
+      "test": "one-sided paired t test at alpha 0.05"
+    },
+    "decision": "The primary adaptive-rescue claim is confirmed only if both component tests and the +0.005 observed-gain gate pass. This is an intersection-union decision for one prospectively selected candidate."
+  },
+  "registered_secondary_claims": {
+    "clean_scope": {
+      "contrast": "H7 max-safe minus H6 global-safe at share 0.44",
+      "test": "paired two-sided interval plus directional one-sided test for a contextual deficit"
+    },
+    "exploration": {
+      "contrast": "H8 top3-safe minus H9 top3-bypass at share 0.44",
+      "test": "paired completion interval/test plus failure-mode decomposition",
+      "language_boundary": "Active-before failures on scheduled calls are bypass-exposed; trajectory-level causal language is reserved for the prospectively matched H8-vs-H9 policy contrast."
+    },
+    "mechanism_conjunction": {
+      "relation_component": "H8 minus H7 conflict-plus-substitute rate is below zero",
+      "missing_component": "the one-sided upper bound on H8 minus H7 combined missing-skill rate is below +0.005",
+      "decision": "both components must pass"
+    },
+    "representation_and_belief_sensitivity": {
+      "contrasts": [
+        "H10 Bayes-safe minus H8 top3-safe completion",
+        "H11 Bayes-hybrid-safe minus H10 Bayes-safe completion",
+        "H11 Bayes-hybrid-safe minus H7 max-safe completion"
+      ],
+      "multiplicity": "Holm correction across the three one-sided completion tests",
+      "status": "registered sensitivity; failure does not alter the H8 primary decision"
+    },
+    "attribution_noise": {
+      "conditions": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "anchor_share": 0.44,
+      "corruption": "For relational diagnoses only, a task-keyed common random draw may replace the culprit with another selected skill while preserving relation type, protected target, direction, and executor. Corruption sets are nested across noise rates.",
+      "tests": [
+        "H8-minus-H7 completion advantage remains positive at each noise level",
+        "advantage degradation from clean is noninferior to -0.01 at noise 0.10 and 0.20"
+      ],
+      "reporting": "Report intended, realized, and skipped corruption counts."
+    }
+  },
+  "inference": {
+    "unit": "seed",
+    "paired": true,
+    "primary_test": "paired one-sample t test on seed differences",
+    "interval": "two-sided 95% paired t interval",
+    "bootstrap": "deterministic 50000-resample paired percentile interval",
+    "effect_size": "paired Cohen dz",
+    "nonparametric_corroboration": "paired Wilcoxon signed-rank",
+    "secondary_multiplicity": "Holm family-wise correction for each declared secondary family",
+    "report_all": true
+  },
+  "replay_diagnostic": {
+    "script": "scripts/analyze_phase10_replay.py",
+    "reconstruction": "Rebuild public task text from saved seed/config and replay online traces with the exact method-specific writer, representation, positive evidence, and attribution-noise rule.",
+    "outputs": [
+      "max, top-3, global, and actual query-level pre-failure coverage",
+      "no-similar, similar-but-max-inactive, and active partitions",
+      "scheduled calls, active-on-scheduled counts, and bypass-exposed counts",
+      "Bayesian local negative/positive evidence, posterior mean, and posterior variance"
+    ],
+    "audit": "Reconstructed raw active/pending signature counts must equal logged values for every method/condition/seed.",
+    "causal_boundary": "Pooling coverage is a memory-state diagnostic, not counterfactual completion. The H8-vs-H9 prospective contrast supplies the trajectory-level exploration comparison."
+  },
+  "outcome_blind_workflow": [
+    "Run the complete 105-item matrix without inspecting partial efficacy metrics.",
+    "Run scripts/audit_phase10_remediation.py and require 105/105 items plus every frozen hash to pass.",
+    "Run scripts/analyze_phase10_replay.py and require exact raw-signature reconstruction.",
+    "Only after both audits pass, run scripts/analyze_phase10_remediation.py.",
+    "Report every registered result, including failed gates and adverse safety trade-offs.",
+    "Do not tune K, similarity, evidence threshold, prior strength, costs, representation, noise rates, seeds, endpoints, or margins after outcome access."
+  ],
+  "frozen_code_sha256": {
+    "src/evo_skill_graph/benchmark.py": "B17F067E1D31D95983344E27CA255ACE4636D89822B90BCDE35A9E16C4A566C2",
+    "src/evo_skill_graph/execution.py": "EF9FB30D1F969295BA4259BB334CB2DBEB0BDEE6BA70E6ABF61BF04E2DF09DA7",
+    "src/evo_skill_graph/graph.py": "C0CCDA831C90AAEAB3EF1A8E422733AF381B6F27C6C6F414F678A25156CF3F27",
+    "src/evo_skill_graph/retrievers.py": "1789B81BB0CAE5F9A2BB06F16C1E0E350258F2DD93BE533029E11E9D4BD01838",
+    "src/evo_skill_graph/run_experiment.py": "46A351B1B1A78DEBB010437D2B922332C059C700514D462FC977CB3311988581",
+    "scripts/test_phase4_protocol.py": "4A07C1B78C6EA78A7C64899186B2649339ED469D69B84BF18C90F25F3D97683A",
+    "scripts/run_phase10_remediation.py": "B6D19862FE312290E609CFD13621DA1ECD2632540FE1E07A323206B8A7D057D5",
+    "scripts/audit_phase10_remediation.py": "466226E2852F1D6CF7CEBBED399F5708615DDC4DCB8D4BC6B93A00654F3BECB6",
+    "scripts/analyze_phase10_remediation.py": "7D39295EDD4F9A648EF0087C45470C0C24691B860493BC5F9490B809ABAE8914",
+    "scripts/analyze_phase10_replay.py": "24547675CD0B29DA13DACB44E44797AA838EAB6DA4D34A3571C8DF880C8B938E"
+  },
+  "scope_boundary": "The study remains a controlled synthetic benchmark with oracle failure type and controlled culprit corruption. It does not establish transfer to a standard interactive agent benchmark.",
+  "stop_rule": "After sealed analysis, preserve the outcome exactly. No candidate, endpoint, seed, margin, or favorable subset may be selected post hoc. A failed work item may only be resumed under its exact registered configuration."
+}

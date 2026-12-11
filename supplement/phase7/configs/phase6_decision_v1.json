@@ -1,0 +1,134 @@
+{
+  "manifest_version": "phase6-context-decision-v1",
+  "created": "2026-07-26",
+  "authority": "configs/phase6_context_candidates_v1.json",
+  "decision": "reject_all_context_candidates_and_stop_mechanism_optimization",
+  "selection_status": "no_candidate_meets_all_registered_gates",
+  "selected_method": null,
+  "eligible_candidates": [],
+  "development_seeds": [
+    211,
+    223,
+    227,
+    229,
+    233,
+    239,
+    241
+  ],
+  "primary_shares": [
+    0.2,
+    0.44,
+    0.6
+  ],
+  "audit": {
+    "primary_items_passed": 21,
+    "primary_items_expected": 21,
+    "zero_boundary_seeds_passed": 7,
+    "zero_boundary_seeds_expected": 7,
+    "exact_online_trace_equality": true,
+    "exact_metric_trajectory_equality": true,
+    "shared_heldout_manifest_equality": true,
+    "information_boundary_passed": true
+  },
+  "reference_scores": {
+    "fcsg_three_share_mean": 0.7698412698412698,
+    "skillsdag_plus_three_share_mean": 0.7448412698412699,
+    "fcsg_share_0p44_relation_rate": 0.02738095238095233,
+    "fcsg_share_0p44_missing_rate": 0.22738095238095238
+  },
+  "candidate_results": [
+    {
+      "method": "fcsg_ctx_t1_s50",
+      "three_share_mean": 0.7503968253968254,
+      "share_0p44_success": 0.7321428571428571,
+      "share_0p44_success_minus_fcsg": -0.013095238095238113,
+      "share_0p44_paired_bootstrap_95": [
+        -0.032142857142857154,
+        0.009523809523809506
+      ],
+      "share_0p44_relation_rate": 0.04880952380952374,
+      "share_0p44_missing_rate": 0.21904761904761907,
+      "gates": {
+        "zero_invariance": true,
+        "relation": false,
+        "missing": false,
+        "beats_fcsg": false,
+        "beats_skillsdag_plus": true,
+        "information_boundary": true
+      },
+      "eligible": false
+    },
+    {
+      "method": "fcsg_ctx_t2_s50",
+      "three_share_mean": 0.7420634920634921,
+      "share_0p44_success": 0.7285714285714285,
+      "share_0p44_success_minus_fcsg": -0.016666666666666687,
+      "share_0p44_paired_bootstrap_95": [
+        -0.042857142857142864,
+        0.011904761904761862
+      ],
+      "share_0p44_relation_rate": 0.0642857142857142,
+      "share_0p44_missing_rate": 0.20714285714285713,
+      "gates": {
+        "zero_invariance": true,
+        "relation": false,
+        "missing": true,
+        "beats_fcsg": false,
+        "beats_skillsdag_plus": false,
+        "information_boundary": true
+      },
+      "eligible": false
+    },
+    {
+      "method": "fcsg_ctx_t2_s75",
+      "three_share_mean": 0.7416666666666667,
+      "share_0p44_success": 0.7285714285714285,
+      "share_0p44_success_minus_fcsg": -0.016666666666666687,
+      "share_0p44_paired_bootstrap_95": [
+        -0.042857142857142864,
+        0.010714285714285692
+      ],
+      "share_0p44_relation_rate": 0.0642857142857142,
+      "share_0p44_missing_rate": 0.20714285714285713,
+      "gates": {
+        "zero_invariance": true,
+        "relation": false,
+        "missing": true,
+        "beats_fcsg": false,
+        "beats_skillsdag_plus": false,
+        "information_boundary": true
+      },
+      "eligible": false
+    }
+  ],
+  "prohibited_followup": [
+    "do not tune another evidence threshold on Phase-6 development seeds",
+    "do not tune another context similarity on Phase-6 development seeds",
+    "do not run the conditional robustness/noise pass because eligibility failed",
+    "do not describe any Phase-6 candidate as selected"
+  ],
+  "required_followup": "redesign the manuscript as a negative relation-scope study; any final-seed analysis must be prospectively specified and all mechanisms must remain frozen",
+  "final_seeds_still_sealed": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149,
+    151,
+    157,
+    163,
+    167,
+    173,
+    179,
+    181,
+    191,
+    193,
+    197,
+    199
+  ]
+}

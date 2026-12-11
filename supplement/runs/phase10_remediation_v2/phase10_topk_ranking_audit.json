@@ -1,0 +1,28 @@
+{
+  "analysis": "phase10-topk-ranking-semantics-v1",
+  "evaluator_only": true,
+  "frozen_policy": "rank eligible buckets by decreasing Jaccard similarity, then sum at most three weighted contributions",
+  "alternative_checked": "rank eligible buckets by decreasing weighted contribution",
+  "scope": "recorded relational diagnosis states reconstructed by the frozen replay; not every candidate relation queried during retrieval",
+  "items_reconstructed": 630,
+  "relational_events": 29166,
+  "maximum_eligible_bucket_count": 3,
+  "weight_disagreement_count": 0,
+  "activation_disagreement_count": 0,
+  "similarity_top3_below_max_count": 0,
+  "reconstruction_errors": [],
+  "passed": true,
+  "frozen_source_hashes": {
+    "src/evo_skill_graph/benchmark.py": "B17F067E1D31D95983344E27CA255ACE4636D89822B90BCDE35A9E16C4A566C2",
+    "src/evo_skill_graph/execution.py": "EF9FB30D1F969295BA4259BB334CB2DBEB0BDEE6BA70E6ABF61BF04E2DF09DA7",
+    "src/evo_skill_graph/graph.py": "AA53B9F8AE82F9EEC1437A0E5CD4C0BDC774FDEA1033059953BF548EAFBA338E",
+    "src/evo_skill_graph/retrievers.py": "51C82F7616FDEFBB60A48F62B2D45AA8CE7950CAF2FF8DFC3C0A0BB80ADD6710",
+    "src/evo_skill_graph/run_experiment.py": "975F935098E24DACD7807402BFC65C1EEEF38D15B10951FE8480D1261661CE70",
+    "scripts/test_phase4_protocol.py": "4A07C1B78C6EA78A7C64899186B2649339ED469D69B84BF18C90F25F3D97683A",
+    "scripts/run_phase10_remediation.py": "5E280DCF1DB3FEB28A76C3966C7D78BBCA6BF1E767F687EEDB901C02DFC44059",
+    "scripts/audit_phase10_remediation.py": "3B6ACA5DA6148CECA6E51EC1C9A63E99985D06E7A6BE55C5A13737E03FF2DBE1",
+    "scripts/analyze_phase10_remediation.py": "EA3DE385F4000583BA8E6996F93C8A7933D3BF3F73605FF69C6011A5374D9904",
+    "scripts/analyze_phase10_replay.py": "FB30245976DE6A5B8D770B70F167753A29738EB885C306725C8B333F9795F8F9"
+  },
+  "events_sha256": "50885BF4E135F43FE29CE77F8BD97DCFF7E21833ACBBBFFA7DFA5A33152EA114"
+}

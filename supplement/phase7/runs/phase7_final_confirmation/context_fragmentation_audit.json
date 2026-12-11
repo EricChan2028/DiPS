@@ -1,0 +1,14 @@
+{
+  "analysis": "context-relation-evidence-fragmentation-v1",
+  "evaluator_only": true,
+  "input": "runs/phase7_final_confirmation",
+  "items_reconstructed": 189,
+  "relational_events": 8649,
+  "reconstruction_passed": true,
+  "errors": [],
+  "notes": [
+    "Task domain/query are reconstructed from the saved seed/config.",
+    "Required skills and forbidden pairs are not read by retrieval.",
+    "active_before is memory-state coverage before graph update; scheduled exploration may still ignore an active relation."
+  ]
+}

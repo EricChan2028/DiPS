@@ -1,0 +1,124 @@
+{
+  "manifest_version": "phase7-negative-confirmation-v1",
+  "created": "2026-07-26",
+  "status": "locked_before_final_execution",
+  "origin": {
+    "development_decision": "configs/phase6_decision_v1.json",
+    "development_result": "No context candidate met all Phase-6 gates; mechanism optimization stopped.",
+    "final_seed_prior_use_check": "No seed_101 through seed_199 directory from the registered set existed under runs/ at lock time."
+  },
+  "paper_thesis": "Persistent negative skill relations behave as context classifiers. Context-free relations incur false blocks when compatibility changes, but naive context indexing can fragment evidence so severely that false allows increase faster than false blocks fall.",
+  "execution": {
+    "outdir": "runs/phase7_final_confirmation",
+    "final_seeds": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149,
+      151,
+      157,
+      163,
+      167,
+      173,
+      179,
+      181,
+      191,
+      193,
+      197,
+      199
+    ],
+    "relational_task_shares": [
+      0.2,
+      0.44,
+      0.6
+    ],
+    "methods": [
+      "fcsg_ctx_t1_s50",
+      "fcsg_ctx_t2_s50",
+      "fcsg_ctx_t2_s75",
+      "fcsg_v2_t2",
+      "skillsdag_plus",
+      "fcsg"
+    ],
+    "rounds": 10,
+    "tasks_per_round": 80,
+    "eval_tasks_per_round": 120,
+    "tasks_per_split": 240,
+    "library_size": 300,
+    "budget": 5,
+    "conflict_rate": 0.3,
+    "substitute_rate": 0.35,
+    "diagnoser": "oracle",
+    "diagnosis_noise": 0.0,
+    "generic_relational_hazards": "exclude",
+    "eval_task_policy": "shared",
+    "method_rng_policy": "isolated",
+    "python_hash_seed": "0",
+    "analysis_round": 9
+  },
+  "confirmatory_claims": {
+    "primary_non_superiority": {
+      "estimand": "For each H3-H5 candidate and seed, average final-round held-out completion equally over shares .20, .44, and .60, then subtract H0 fcsg.",
+      "practical_benefit_margin": 0.01,
+      "tests": "Three paired one-sample t tests of H0: mean difference >= +.01 versus H1: mean difference < +.01.",
+      "multiplicity": "Holm family-wise correction over H3, H4, and H5 at alpha .05.",
+      "decision": "The primary negative claim is confirmed only if all three Holm-adjusted tests reject.",
+      "robustness": "Report paired dz, two-sided t intervals, deterministic 50000-resample paired bootstrap intervals, and margin-shifted paired Wilcoxon tests."
+    },
+    "mechanism_tradeoff": {
+      "anchor": "fcsg_ctx_t2_s50",
+      "share": 0.44,
+      "missing_estimand": "candidate minus H0 combined missing-skill rate",
+      "missing_margin": -0.01,
+      "missing_test": "H0: difference >= -.01 versus H1: difference < -.01",
+      "relation_estimand": "candidate minus H0 conflict-plus-substitute failure rate",
+      "relation_margin": 0.005,
+      "relation_test": "H0: difference <= +.005 versus H1: difference > +.005",
+      "decision": "Tradeoff is confirmed only when both component tests reject at alpha .05; this conjunction is an intersection-union test."
+    },
+    "secondary_density_interaction": {
+      "estimand": "(H0-H3 completion at share .60) minus (H0-H3 completion at share .20)",
+      "test": "paired one-sided t test against zero",
+      "status": "secondary; report regardless of direction"
+    }
+  },
+  "evidence_fragmentation_diagnostic": {
+    "script": "scripts/analyze_context_fragmentation.py",
+    "status": "evaluator-only, frozen before final execution",
+    "reconstruction": "Rebuild public task domain/query from the saved seed/config and replay saved online traces into a fresh graph.",
+    "audit": "Reconstructed final active and pending signature counts must equal logged counts for every seed/share/method.",
+    "failure_partition": [
+      "active relation before failure",
+      "similar prior context but insufficient weighted evidence",
+      "no prior context meeting the similarity gate"
+    ],
+    "analysis_unit": "seed; event-pooled values are descriptive only",
+    "information_boundary": "Required skills, forbidden pairs, preferred executors, task IDs as features, and heldout outcomes never enter retrieval."
+  },
+  "outcome_blind_workflow": [
+    "Run all 63 share-seed items without inspecting partial metrics.",
+    "Run scripts/audit_phase7_final.py and require 63/63 pass plus frozen source hashes.",
+    "Run the frozen evidence-fragmentation reconstruction and require zero count mismatches.",
+    "Only then run scripts/analyze_phase7_confirmation.py.",
+    "Do not modify or select a mechanism after final outcomes.",
+    "A failed work item may only be resumed under its exact registered configuration."
+  ],
+  "frozen_code_sha256": {
+    "src/evo_skill_graph/benchmark.py": "B17F067E1D31D95983344E27CA255ACE4636D89822B90BCDE35A9E16C4A566C2",
+    "src/evo_skill_graph/execution.py": "EF9FB30D1F969295BA4259BB334CB2DBEB0BDEE6BA70E6ABF61BF04E2DF09DA7",
+    "src/evo_skill_graph/graph.py": "F3F2E8F80D8A27B6D650E057D49B43B95C366F2D4D0E4EC2D946EC7CB5BA8443",
+    "src/evo_skill_graph/retrievers.py": "B5938533C09B0C852279DB22E0A9641AE76973EE069BA31E16CC1B37E8F998E4",
+    "src/evo_skill_graph/run_experiment.py": "344AFE9F37E53F1F10756E3238A5C9C1BA10DD3E19BD151E3BFEC47B700398AD",
+    "scripts/run_regime_map.py": "8D203A7CB2B9A1A28479E9DCBB7042A9DE521375F7B1529BFBB84390AC987847",
+    "scripts/audit_phase7_final.py": "EC850E97F1577510C100CACA7C933E0996450B1BE950566E750B52A2BDAB0B7F",
+    "scripts/analyze_phase7_confirmation.py": "E845EB3A0923737195E886C4A460FF1F737019DF69A33EE50923CDDE1FC49368",
+    "scripts/analyze_context_fragmentation.py": "A70C6138811C702B2EC177B97B84D3E12686C57461A9469E2F3963E33E371FB1"
+  },
+  "stop_rule": "After the sealed analysis, report confirmation or inconclusiveness exactly as registered. No further candidate tuning, seed replacement, endpoint replacement, or favorable-subset selection is permitted."
+}

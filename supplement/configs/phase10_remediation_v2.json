@@ -1,0 +1,155 @@
+{
+  "manifest_version": "phase10-review-remediation-v2",
+  "created": "2026-07-27",
+  "status": "locked_before_execution",
+  "supersedes": {
+    "protocol": "configs/phase10_remediation_v1.json",
+    "reason": "The first outcome-blind launch was terminated because unindexed Bayesian evidence lookup made the run computationally unacceptable.",
+    "partial_output": "runs/phase10_remediation_aborted_v1_unread",
+    "outcome_access": "No efficacy metric, trace, or summary from the aborted launch was opened.",
+    "scientific_change": "none"
+  },
+  "semantic_equivalence_audit": {
+    "unoptimized_excluded_seed": 701,
+    "optimized_excluded_seed": 701,
+    "condition": {
+      "share": 0.44,
+      "attribution_noise": 0.1
+    },
+    "methods": 7,
+    "rounds": 10,
+    "artifacts_compared": [
+      "traces.jsonl",
+      "metrics.csv",
+      "eval_metrics.csv",
+      "per_domain_metrics.csv",
+      "eval_task_manifest.csv",
+      "summary.json",
+      "eval_summary.json",
+      "context_policy_manifest.json",
+      "diagnoser_stats.json"
+    ],
+    "result": "9/9 behavioral artifacts byte-identical",
+    "runtime_before_seconds": 632.6,
+    "runtime_after_seconds": 238.8,
+    "speedup": 2.65
+  },
+  "origin": {
+    "review_score": "5.8/10 mock review",
+    "quality_target": "8/10-quality revision; no external score guarantee",
+    "locked_prior_result": "Phase 7 remains a prospective negative result for H3-H5 and is not recomputed or reinterpreted.",
+    "fresh_seed_check": "No registered Phase-10 seed directory existed under runs/ at the original v1 lock. No registered seed was used in runtime profiling or equivalence checks."
+  },
+  "execution": {
+    "outdir": "runs/phase10_remediation_v2",
+    "seeds": [
+      1009,
+      1013,
+      1019,
+      1021,
+      1031,
+      1033,
+      1039,
+      1049,
+      1051,
+      1061,
+      1063,
+      1069,
+      1087,
+      1091,
+      1093,
+      1097,
+      1103,
+      1109,
+      1117,
+      1123,
+      1129
+    ],
+    "conditions": [
+      {
+        "share": 0.2,
+        "attribution_noise": 0.0
+      },
+      {
+        "share": 0.44,
+        "attribution_noise": 0.0
+      },
+      {
+        "share": 0.6,
+        "attribution_noise": 0.0
+      },
+      {
+        "share": 0.44,
+        "attribution_noise": 0.1
+      },
+      {
+        "share": 0.44,
+        "attribution_noise": 0.2
+      }
+    ],
+    "methods": [
+      "fcsg_ctx_global_t2_safe",
+      "fcsg_ctx_max_t2_s50_safe",
+      "fcsg_ctx_top3_t2_s50_safe",
+      "fcsg_ctx_top3_t2_s50_bypass",
+      "fcsg_ctx_bayes_t2_s50_safe",
+      "fcsg_ctx_bayes_hybrid_t2_s50_safe",
+      "fcsg"
+    ],
+    "policy_labels": {
+      "H6": "fcsg_ctx_global_t2_safe",
+      "H7": "fcsg_ctx_max_t2_s50_safe",
+      "H8": "fcsg_ctx_top3_t2_s50_safe",
+      "H9": "fcsg_ctx_top3_t2_s50_bypass",
+      "H10": "fcsg_ctx_bayes_t2_s50_safe",
+      "H11": "fcsg_ctx_bayes_hybrid_t2_s50_safe",
+      "H0_reference": "fcsg"
+    },
+    "work_items": 105,
+    "rounds": 10,
+    "tasks_per_round": 80,
+    "eval_tasks_per_round": 120,
+    "tasks_per_split": 240,
+    "library_size": 300,
+    "budget": 5,
+    "conflict_rate": 0.3,
+    "substitute_rate": 0.35,
+    "predicate_noise": 0.3,
+    "generic_relational_hazards": "exclude",
+    "diagnoser": "oracle",
+    "diagnosis_noise_mode": "attribution_crn",
+    "eval_task_policy": "shared",
+    "method_rng_policy": "isolated",
+    "exploration_rate": 0.15,
+    "effective_exploration_schedule": "deterministic every sixth retrieval call (16.7%)",
+    "python_hash_seed": "0",
+    "analysis_round": 9
+  },
+  "scientific_contract": {
+    "matched_family": "H6 global-safe, H7 max-safe, H8 top3-safe, H9 top3-bypass, H10 empirical-Bayes-safe, H11 empirical-Bayes-hybrid-safe; H0 is a composite continuity reference.",
+    "primary": "H8 must exceed H7 with one-sided paired p<0.05 and observed gain at least +0.005, and H8 must be noninferior to H6 at margin -0.01 with one-sided paired p<0.05.",
+    "secondary": "Clean scope, safe-vs-bypass exploration, relation/missing conjunction, Bayesian/hybrid sensitivity with Holm correction, and 10%/20% culprit-attribution robustness are all reported.",
+    "inference": "seed-paired t tests, two-sided 95% intervals, 50000 paired bootstrap intervals, paired dz, Wilcoxon corroboration, and declared Holm families",
+    "scope_boundary": "controlled synthetic benchmark with oracle failure type and controlled culprit corruption; no standard interactive benchmark claim"
+  },
+  "outcome_blind_workflow": [
+    "Run all 105 work items without inspecting partial efficacy outputs.",
+    "Require scripts/audit_phase10_remediation.py to pass 105/105 and all frozen hashes.",
+    "Require scripts/analyze_phase10_replay.py to reconstruct raw active/pending signature counts exactly.",
+    "Only then run scripts/analyze_phase10_remediation.py.",
+    "Report all registered outcomes and do not tune or select after access."
+  ],
+  "frozen_code_sha256": {
+    "src/evo_skill_graph/benchmark.py": "B17F067E1D31D95983344E27CA255ACE4636D89822B90BCDE35A9E16C4A566C2",
+    "src/evo_skill_graph/execution.py": "EF9FB30D1F969295BA4259BB334CB2DBEB0BDEE6BA70E6ABF61BF04E2DF09DA7",
+    "src/evo_skill_graph/graph.py": "AA53B9F8AE82F9EEC1437A0E5CD4C0BDC774FDEA1033059953BF548EAFBA338E",
+    "src/evo_skill_graph/retrievers.py": "51C82F7616FDEFBB60A48F62B2D45AA8CE7950CAF2FF8DFC3C0A0BB80ADD6710",
+    "src/evo_skill_graph/run_experiment.py": "975F935098E24DACD7807402BFC65C1EEEF38D15B10951FE8480D1261661CE70",
+    "scripts/test_phase4_protocol.py": "4A07C1B78C6EA78A7C64899186B2649339ED469D69B84BF18C90F25F3D97683A",
+    "scripts/run_phase10_remediation.py": "5E280DCF1DB3FEB28A76C3966C7D78BBCA6BF1E767F687EEDB901C02DFC44059",
+    "scripts/audit_phase10_remediation.py": "3B6ACA5DA6148CECA6E51EC1C9A63E99985D06E7A6BE55C5A13737E03FF2DBE1",
+    "scripts/analyze_phase10_remediation.py": "EA3DE385F4000583BA8E6996F93C8A7933D3BF3F73605FF69C6011A5374D9904",
+    "scripts/analyze_phase10_replay.py": "FB30245976DE6A5B8D770B70F167753A29738EB885C306725C8B333F9795F8F9"
+  },
+  "stop_rule": "No policy, threshold, K, representation, prior, cost, seed, condition, endpoint, margin, or favorable subset may change after outcome access. A failed item may only resume under this exact configuration."
+}

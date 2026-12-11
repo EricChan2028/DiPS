@@ -1,0 +1,121 @@
+{
+  "protocol": "phase7-negative-confirmation-v1",
+  "n_seeds": 21,
+  "shares": [
+    0.2,
+    0.44,
+    0.6
+  ],
+  "analysis_unit": "seed",
+  "final_round": 9,
+  "bootstrap_samples": 50000,
+  "primary_claim": "all three frozen context candidates rule out a >=1 percentage point equal-share completion benefit over global FCSG",
+  "primary_confirmed": true,
+  "primary_rows": [
+    {
+      "candidate": "fcsg_ctx_t1_s50",
+      "n_seeds": 21,
+      "candidate_mean": 0.7387566137566137,
+      "reference_mean": 0.75,
+      "candidate_minus_reference": -0.011243386243386241,
+      "paired_sd": 0.01757866338012158,
+      "paired_dz": -0.6396041610365303,
+      "two_sided_95_low": -0.019245097879723536,
+      "two_sided_95_high": -0.0032416746070489458,
+      "bootstrap_95_low": -0.018518518518518507,
+      "bootstrap_95_high": -0.0038359788359788433,
+      "one_sided_95_upper": -0.004627403565515508,
+      "benefit_margin": 0.01,
+      "t_non_superiority": -5.537931034482767,
+      "p_non_superiority_raw": 1.011090685856312e-05,
+      "p_non_superiority_holm": 1.011090685856312e-05,
+      "wilcoxon_p_non_superiority": 0.00013992491139415178,
+      "rules_out_one_point_benefit": true
+    },
+    {
+      "candidate": "fcsg_ctx_t2_s50",
+      "n_seeds": 21,
+      "candidate_mean": 0.7201058201058201,
+      "reference_mean": 0.75,
+      "candidate_minus_reference": -0.0298941798941799,
+      "paired_sd": 0.024452409717160683,
+      "paired_dz": -1.2225453540147493,
+      "two_sided_95_low": -0.04102478335015998,
+      "two_sided_95_high": -0.01876357643819982,
+      "bootstrap_95_low": -0.040343915343915314,
+      "bootstrap_95_high": -0.019973544973544987,
+      "one_sided_95_upper": -0.020691163963863238,
+      "benefit_margin": 0.01,
+      "t_non_superiority": -7.47648600967794,
+      "p_non_superiority_raw": 1.6314394943306703e-07,
+      "p_non_superiority_holm": 4.735370017886156e-07,
+      "wilcoxon_p_non_superiority": 3.431969652506334e-05,
+      "rules_out_one_point_benefit": true
+    },
+    {
+      "candidate": "fcsg_ctx_t2_s75",
+      "n_seeds": 21,
+      "candidate_mean": 0.7199735449735452,
+      "reference_mean": 0.75,
+      "candidate_minus_reference": -0.03002645502645503,
+      "paired_sd": 0.024479442238307753,
+      "paired_dz": -1.2265988225608664,
+      "two_sided_95_low": -0.04116936353853321,
+      "two_sided_95_high": -0.018883546514376848,
+      "bootstrap_95_low": -0.04060846560846561,
+      "bootstrap_95_high": -0.019973544973545015,
+      "one_sided_95_upper": -0.02081326501817915,
+      "benefit_margin": 0.01,
+      "t_non_superiority": -7.492991799969861,
+      "p_non_superiority_raw": 1.5784566726287186e-07,
+      "p_non_superiority_holm": 4.735370017886156e-07,
+      "wilcoxon_p_non_superiority": 3.436314792831122e-05,
+      "rules_out_one_point_benefit": true
+    }
+  ],
+  "mechanism_tradeoff": {
+    "candidate": "fcsg_ctx_t2_s50",
+    "share": 0.44,
+    "missing_difference": -0.006349206349206341,
+    "missing_paired_sd": 0.051296033655469586,
+    "missing_two_sided_95": [
+      -0.029698880924753143,
+      0.01700046822634046
+    ],
+    "missing_one_sided_95_upper": 0.0129567933601819,
+    "missing_margin": -0.01,
+    "missing_p_one_sided": 0.6261493304727436,
+    "missing_gate_confirmed": false,
+    "relation_difference": 0.03928571428571429,
+    "relation_paired_sd": 0.025973124082465975,
+    "relation_two_sided_95": [
+      0.027462889949836772,
+      0.051108538621591815
+    ],
+    "relation_one_sided_95_lower": 0.02951035564188812,
+    "relation_margin": 0.005,
+    "relation_p_one_sided": 3.2515322949201062e-06,
+    "relation_gate_confirmed": true,
+    "tradeoff_confirmed": false,
+    "multiplicity_note": "The directional tradeoff is a conjunction; both component tests must reject at alpha .05 (intersection-union test)."
+  },
+  "secondary_density_interaction": {
+    "density_interaction_estimand": "(H0-H3 at share .60) - (H0-H3 at share .20)",
+    "density_interaction_mean": 0.020238095238095218,
+    "density_interaction_two_sided_95": [
+      0.0036353016192277182,
+      0.03684088885696272
+    ],
+    "density_interaction_p_one_sided": 0.009689078755882296,
+    "density_interaction_confirmed": true
+  },
+  "all_method_equal_share_means": {
+    "fcsg": 0.75,
+    "fcsg_ctx_t1_s50": 0.7387566137566137,
+    "fcsg_ctx_t2_s50": 0.7201058201058201,
+    "fcsg_ctx_t2_s75": 0.7199735449735452,
+    "fcsg_v2_t2": 0.7289682539682539,
+    "skillsdag_plus": 0.7228835978835978
+  },
+  "decision": "confirm_negative_relation_scope_study"
+}

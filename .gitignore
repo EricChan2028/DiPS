@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# fresh reruns and regenerated figures stay out of the release
+out/
+supplement/paper_aaai/

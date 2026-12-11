@@ -1,0 +1,33 @@
+{
+  "rounds": 10,
+  "tasks_per_round": 80,
+  "library_size": 300,
+  "tasks_per_split": 240,
+  "conflict_rate": 0.3,
+  "substitute_rate": 0.35,
+  "relational_task_share": 0.44,
+  "generic_relational_hazards": "exclude",
+  "budget": 5,
+  "seed": 1069,
+  "outdir": "runs/runs_nomem/share_0p44/noise_0p00/seed_1069",
+  "diagnoser": "oracle",
+  "diagnosis_noise": 0.0,
+  "diagnosis_noise_mode": "attribution_crn",
+  "eval_tasks_per_round": 120,
+  "eval_task_policy": "shared",
+  "method_rng_policy": "isolated",
+  "methods": [
+    "fcsg_ctx_nomem_safe"
+  ],
+  "quiet": true,
+  "ema_alpha": 0.3,
+  "conflict_weight": 3.0,
+  "substitute_weight": 1.5,
+  "exploration_rate_fcsg": 0.15,
+  "type_eps": 0.3,
+  "type_weight": 2.0,
+  "predicate_noise": 0.3,
+  "base_url": null,
+  "model": null,
+  "python_hash_seed": "0"
+}

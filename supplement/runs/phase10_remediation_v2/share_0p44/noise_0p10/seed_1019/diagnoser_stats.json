@@ -1,0 +1,8 @@
+{
+  "diagnoser": "oracle",
+  "model": null,
+  "eligible_diagnoses": 202,
+  "intended_corruptions": 20,
+  "realized_corruptions": 20,
+  "skipped_no_alternative": 0
+}

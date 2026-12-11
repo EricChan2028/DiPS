@@ -1,0 +1,821 @@
+[
+ {
+  "share": 0.2,
+  "seed": 1009,
+  "tasks": 480,
+  "tasks_with_forbidden": 86,
+  "forbidden_pairs": 28,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1013,
+  "tasks": 480,
+  "tasks_with_forbidden": 94,
+  "forbidden_pairs": 27,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1019,
+  "tasks": 480,
+  "tasks_with_forbidden": 94,
+  "forbidden_pairs": 23,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1021,
+  "tasks": 480,
+  "tasks_with_forbidden": 70,
+  "forbidden_pairs": 26,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1031,
+  "tasks": 480,
+  "tasks_with_forbidden": 91,
+  "forbidden_pairs": 29,
+  "culprits": 25,
+  "culprit_kinds": {
+   "decoy": 25
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1033,
+  "tasks": 480,
+  "tasks_with_forbidden": 80,
+  "forbidden_pairs": 27,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1039,
+  "tasks": 480,
+  "tasks_with_forbidden": 100,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1049,
+  "tasks": 480,
+  "tasks_with_forbidden": 109,
+  "forbidden_pairs": 24,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1051,
+  "tasks": 480,
+  "tasks_with_forbidden": 81,
+  "forbidden_pairs": 26,
+  "culprits": 25,
+  "culprit_kinds": {
+   "decoy": 25
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1061,
+  "tasks": 480,
+  "tasks_with_forbidden": 91,
+  "forbidden_pairs": 26,
+  "culprits": 24,
+  "culprit_kinds": {
+   "decoy": 24
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1063,
+  "tasks": 480,
+  "tasks_with_forbidden": 90,
+  "forbidden_pairs": 27,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1069,
+  "tasks": 480,
+  "tasks_with_forbidden": 90,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1087,
+  "tasks": 480,
+  "tasks_with_forbidden": 100,
+  "forbidden_pairs": 24,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1091,
+  "tasks": 480,
+  "tasks_with_forbidden": 94,
+  "forbidden_pairs": 24,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1093,
+  "tasks": 480,
+  "tasks_with_forbidden": 98,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1097,
+  "tasks": 480,
+  "tasks_with_forbidden": 92,
+  "forbidden_pairs": 22,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1103,
+  "tasks": 480,
+  "tasks_with_forbidden": 106,
+  "forbidden_pairs": 28,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1109,
+  "tasks": 480,
+  "tasks_with_forbidden": 86,
+  "forbidden_pairs": 28,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1117,
+  "tasks": 480,
+  "tasks_with_forbidden": 110,
+  "forbidden_pairs": 23,
+  "culprits": 20,
+  "culprit_kinds": {
+   "decoy": 20
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1123,
+  "tasks": 480,
+  "tasks_with_forbidden": 101,
+  "forbidden_pairs": 22,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.2,
+  "seed": 1129,
+  "tasks": 480,
+  "tasks_with_forbidden": 100,
+  "forbidden_pairs": 27,
+  "culprits": 24,
+  "culprit_kinds": {
+   "decoy": 24
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1009,
+  "tasks": 480,
+  "tasks_with_forbidden": 216,
+  "forbidden_pairs": 28,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1013,
+  "tasks": 480,
+  "tasks_with_forbidden": 206,
+  "forbidden_pairs": 27,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1019,
+  "tasks": 480,
+  "tasks_with_forbidden": 204,
+  "forbidden_pairs": 23,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1021,
+  "tasks": 480,
+  "tasks_with_forbidden": 203,
+  "forbidden_pairs": 26,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1031,
+  "tasks": 480,
+  "tasks_with_forbidden": 229,
+  "forbidden_pairs": 29,
+  "culprits": 25,
+  "culprit_kinds": {
+   "decoy": 25
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1033,
+  "tasks": 480,
+  "tasks_with_forbidden": 210,
+  "forbidden_pairs": 27,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1039,
+  "tasks": 480,
+  "tasks_with_forbidden": 195,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1049,
+  "tasks": 480,
+  "tasks_with_forbidden": 228,
+  "forbidden_pairs": 24,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1051,
+  "tasks": 480,
+  "tasks_with_forbidden": 198,
+  "forbidden_pairs": 26,
+  "culprits": 25,
+  "culprit_kinds": {
+   "decoy": 25
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1061,
+  "tasks": 480,
+  "tasks_with_forbidden": 193,
+  "forbidden_pairs": 26,
+  "culprits": 24,
+  "culprit_kinds": {
+   "decoy": 24
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1063,
+  "tasks": 480,
+  "tasks_with_forbidden": 226,
+  "forbidden_pairs": 27,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1069,
+  "tasks": 480,
+  "tasks_with_forbidden": 205,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1087,
+  "tasks": 480,
+  "tasks_with_forbidden": 216,
+  "forbidden_pairs": 24,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1091,
+  "tasks": 480,
+  "tasks_with_forbidden": 204,
+  "forbidden_pairs": 24,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1093,
+  "tasks": 480,
+  "tasks_with_forbidden": 207,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1097,
+  "tasks": 480,
+  "tasks_with_forbidden": 208,
+  "forbidden_pairs": 22,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1103,
+  "tasks": 480,
+  "tasks_with_forbidden": 213,
+  "forbidden_pairs": 28,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1109,
+  "tasks": 480,
+  "tasks_with_forbidden": 198,
+  "forbidden_pairs": 28,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1117,
+  "tasks": 480,
+  "tasks_with_forbidden": 227,
+  "forbidden_pairs": 23,
+  "culprits": 20,
+  "culprit_kinds": {
+   "decoy": 20
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1123,
+  "tasks": 480,
+  "tasks_with_forbidden": 217,
+  "forbidden_pairs": 22,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.44,
+  "seed": 1129,
+  "tasks": 480,
+  "tasks_with_forbidden": 213,
+  "forbidden_pairs": 27,
+  "culprits": 24,
+  "culprit_kinds": {
+   "decoy": 24
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1009,
+  "tasks": 480,
+  "tasks_with_forbidden": 275,
+  "forbidden_pairs": 28,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1013,
+  "tasks": 480,
+  "tasks_with_forbidden": 289,
+  "forbidden_pairs": 27,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1019,
+  "tasks": 480,
+  "tasks_with_forbidden": 270,
+  "forbidden_pairs": 23,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1021,
+  "tasks": 480,
+  "tasks_with_forbidden": 276,
+  "forbidden_pairs": 26,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1031,
+  "tasks": 480,
+  "tasks_with_forbidden": 308,
+  "forbidden_pairs": 29,
+  "culprits": 25,
+  "culprit_kinds": {
+   "decoy": 25
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1033,
+  "tasks": 480,
+  "tasks_with_forbidden": 295,
+  "forbidden_pairs": 27,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1039,
+  "tasks": 480,
+  "tasks_with_forbidden": 288,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1049,
+  "tasks": 480,
+  "tasks_with_forbidden": 310,
+  "forbidden_pairs": 24,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1051,
+  "tasks": 480,
+  "tasks_with_forbidden": 266,
+  "forbidden_pairs": 26,
+  "culprits": 25,
+  "culprit_kinds": {
+   "decoy": 25
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1061,
+  "tasks": 480,
+  "tasks_with_forbidden": 267,
+  "forbidden_pairs": 26,
+  "culprits": 24,
+  "culprit_kinds": {
+   "decoy": 24
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1063,
+  "tasks": 480,
+  "tasks_with_forbidden": 297,
+  "forbidden_pairs": 27,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1069,
+  "tasks": 480,
+  "tasks_with_forbidden": 278,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1087,
+  "tasks": 480,
+  "tasks_with_forbidden": 288,
+  "forbidden_pairs": 24,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1091,
+  "tasks": 480,
+  "tasks_with_forbidden": 275,
+  "forbidden_pairs": 24,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1093,
+  "tasks": 480,
+  "tasks_with_forbidden": 298,
+  "forbidden_pairs": 25,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1097,
+  "tasks": 480,
+  "tasks_with_forbidden": 281,
+  "forbidden_pairs": 22,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1103,
+  "tasks": 480,
+  "tasks_with_forbidden": 286,
+  "forbidden_pairs": 28,
+  "culprits": 23,
+  "culprit_kinds": {
+   "decoy": 23
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1109,
+  "tasks": 480,
+  "tasks_with_forbidden": 279,
+  "forbidden_pairs": 28,
+  "culprits": 22,
+  "culprit_kinds": {
+   "decoy": 22
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1117,
+  "tasks": 480,
+  "tasks_with_forbidden": 292,
+  "forbidden_pairs": 23,
+  "culprits": 20,
+  "culprit_kinds": {
+   "decoy": 20
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1123,
+  "tasks": 480,
+  "tasks_with_forbidden": 283,
+  "forbidden_pairs": 22,
+  "culprits": 21,
+  "culprit_kinds": {
+   "decoy": 21
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ },
+ {
+  "share": 0.6,
+  "seed": 1129,
+  "tasks": 480,
+  "tasks_with_forbidden": 307,
+  "forbidden_pairs": 27,
+  "culprits": 24,
+  "culprit_kinds": {
+   "decoy": 24
+  },
+  "culprits_ever_required_or_in_closure": 0,
+  "pairs_with_both_endpoints_required": 0
+ }
+]

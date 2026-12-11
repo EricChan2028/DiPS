@@ -1,0 +1,17 @@
+{
+  "fcsg_ctx_nomem_safe": {
+    "graph_update_mode": "contextual_gated",
+    "evidence_threshold": 2,
+    "source_target_attribution": true,
+    "context_representation": "unigram",
+    "bypass_relations_during_exploration": false,
+    "context_similarity_threshold": 0.5,
+    "context_pooling_mode": "zero",
+    "context_top_k": 3,
+    "context_activation_mode": "threshold",
+    "context_prior_strength": 0.5,
+    "context_min_negative_evidence": 2.0,
+    "false_allow_cost": 1.0,
+    "false_block_cost": 2.0
+  }
+}
